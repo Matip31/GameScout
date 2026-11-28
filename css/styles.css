@@ -1,0 +1,341 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0f121a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 80px 30px;
+
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(110deg,
+            #1c2030,
+            #30204d);
+}
+
+.hero-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #a78bfa;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    max-width: 650px;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero-description {
+    max-width: 500px;
+    color: #c4c4d0;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+.site-header {
+    background-color: #151923;
+    border-bottom: 1px solid #292f3d;
+    width: 100%;
+}
+
+.header-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 18px 5%;
+    padding-left: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.logo-highlight {
+    color: #a78bfa;
+}
+
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-link {
+    color: #a1a1aa;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link.active {
+    color: #a78bfa;
+    font-weight: 700;
+}
+
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 3px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 24px;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: background-color 0.2s ease;
+}
+
+.primary-button {
+    background-color: #8b5cf6;
+    color: #ffffff;
+}
+
+.primary-button:hover {
+    background-color: #7c3aed;
+}
+
+.secondary-button {
+    background-color: #ffffff;
+    color: #171321;
+}
+
+.secondary-button:hover {
+    background-color: #ddd6fe;
+}
+
+.content-section {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.deals-content h2 {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+.view-all-link {
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-all-link:hover {
+    color: #c4b5fd;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.game-card {
+    background-color: #191e2a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+}
+
+.game-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+}
+
+.placeholder-image {
+    background: linear-gradient(135deg,
+            #30204d,
+            #252e46);
+}
+
+.game-info {
+    padding: 15px;
+}
+
+.game-info h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+}
+
+.game-info p {
+    margin: 0;
+    color: #a1a1aa;
+    font-size: 0.85rem;
+}
+
+.deals-section {
+    margin: 20px 30px 60px;
+    padding: 45px;
+
+    background: linear-gradient(110deg,
+            #242039,
+            #352451);
+
+    border-radius: 12px;
+}
+
+.deals-content {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.deals-content p:not(.section-subtitle) {
+    color: #c4c4d0;
+    line-height: 1.6;
+}
+
+
+@media screen and (max-width: 650px) {
+
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .main-navigation {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    .main-navigation.show {
+        display: flex;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .hero {
+        min-height: 350px;
+        padding: 50px 24px;
+    }
+
+    .content-section {
+        padding: 40px 20px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.5rem;
+    }
+
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .deals-section {
+        margin: 10px 20px 40px;
+        padding: 25px;
+    }
+
+    .deals-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
