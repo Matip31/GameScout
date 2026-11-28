@@ -1,3 +1,6 @@
+import GameData from "./externalServices.mjs";
+import GameList from "./gameList.mjs";
+import { qs } from "./utils.mjs";
 
 async function loadHeader() {
     const headerContainer = document.querySelector("#header");
@@ -54,3 +57,20 @@ function setupNavigation() {
 }
 
 loadHeader();
+
+async function loadInitialGames() {
+    try {
+        const dataSource = new GameData();
+        const gameList = new GameList(dataSource);
+
+        const games = await gameList.getGames();
+
+        console.log("Games retrieved successfully:", games);
+
+    } catch (error) {
+        console.error("Could not load games:", error);
+    }
+}
+
+loadInitialGames();
+
