@@ -268,6 +268,155 @@ a {
     line-height: 1.6;
 }
 
+.game-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.game-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.game-details p {
+    margin: 0;
+    color: #a1a1aa;
+    font-size: 0.85rem;
+}
+
+.game-details [data-rating] {
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+.game-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.game-details-page {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 30px;
+}
+
+.game-hero {
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #191e2a;
+}
+
+.game-hero>img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+}
+
+.game-hero-content {
+    position: relative;
+    padding: 40px;
+    z-index: 1;
+}
+
+.game-hero-content h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 15px;
+}
+
+.game-hero-content p {
+    color: #d4d4d8;
+}
+
+.game-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.game-description h2,
+.screenshots-section h2 {
+    margin-bottom: 20px;
+}
+
+.game-description p {
+    color: #c4c4d0;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+.game-information {
+    background-color: #191e2a;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.game-information div {
+    margin-bottom: 25px;
+}
+
+.game-information h3 {
+    color: #a78bfa;
+    margin-bottom: 8px;
+}
+
+.game-information p {
+    color: #c4c4d0;
+    line-height: 1.6;
+}
+
+.screenshots-section {
+    margin-top: 60px;
+}
+
+.screenshots-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.screenshots-grid img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 650px) {
+
+    .game-details-page {
+        padding: 25px 20px;
+    }
+
+    .game-hero {
+        min-height: 300px;
+    }
+
+    .game-hero-content {
+        padding: 25px;
+    }
+
+    .game-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .screenshots-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
 
 @media screen and (max-width: 650px) {
 

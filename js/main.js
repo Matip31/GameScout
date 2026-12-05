@@ -1,6 +1,7 @@
 import GameData from "./externalServices.mjs";
 import GameList from "./gameList.mjs";
 import { qs } from "./utils.mjs";
+import GameDetails from "./gameDetails.mjs";
 
 async function loadHeader() {
     const headerContainer = document.querySelector("#header");
@@ -60,17 +61,58 @@ loadHeader();
 
 async function loadInitialGames() {
     try {
+        const gamesContainer = qs("#popular-games");
+        if (!gamesContainer) return;
         const dataSource = new GameData();
         const gameList = new GameList(dataSource);
 
         const games = await gameList.getGames();
 
         console.log("Games retrieved successfully:", games);
+        const gameTemplate = qs("#game-card-template");
+
+        gameList.renderGames(gamesContainer, gameTemplate);
 
     } catch (error) {
         console.error("Could not load games:", error);
     }
 }
 
+
+async function loadGameDetails() {
+
+    try {
+
+        const params = new URLSearchParams(window.location.search);
+        const gameId = params.get("id");
+
+        if (!gameId || !/^\d+$/.test(gameId)) {
+            throw new Error("Invalid game ID");
+        }
+
+        const dataSource = new GameData();
+        const gameDetails = new GameDetails(dataSource);
+
+        await gameDetails.getGame(gameId);
+
+    } catch (error) {
+
+        console.error("Could not load game details:", error);
+
+        document.querySelector("#game-title").textContent =
+            "Could not load game";
+
+        document.querySelector("#game-description").textContent =
+            "Something went wrong while retrieving this game.";
+
+    }
+
+}
+
+
+loadInitialGames();
+if (document.querySelector("#game-title")) {
+    loadGameDetails();
+}
 loadInitialGames();
 

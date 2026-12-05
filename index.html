@@ -17,104 +17,89 @@
 <body>
     <div id="header"></div>
 
-    <main>
-        <main class="home-page">
+    <main class="home-page">
 
-            <section class="hero">
-                <div class="hero-content">
-                    <p class="hero-subtitle">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">YOUR NEXT ADVENTURE STARTS HERE</p>
 
-                    <h1>
-                        Discover your next
-                        <span>favorite game.</span>
-                    </h1>
+                <h1>
+                    Discover your next
+                    <span>favorite game.</span>
+                </h1>
 
-                    <p class="hero-description">
-                        Explore thousands of games, discover new adventures
-                        and find the best gaming deals.
+                <p class="hero-description">
+                    Explore thousands of games, discover new adventures
+                    and find the best gaming deals.
+                </p>
+
+                <a href="./games.html" class="primary-button">
+                    Explore Games
+                </a>
+            </div>
+        </section>
+
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">EXPLORE THE BEST</p>
+                    <h2>Popular Games</h2>
+                </div>
+
+                <a href="./games.html" class="view-all-link">
+                    View all games →
+                </a>
+            </div>
+
+            <div class="games-grid" id="popular-games">
+            </div>
+
+        </section>
+
+
+        <section class="deals-section">
+
+            <div class="deals-content">
+                <div>
+                    <p class="section-subtitle">SAVE MONEY, PLAY MORE</p>
+                    <h2>Find the best gaming deals.</h2>
+                    <p>
+                        Discover great discounts and get your favorite
+                        games at the best prices.
                     </p>
-
-                    <a href="./games.html" class="primary-button">
-                        Explore Games
-                    </a>
-                </div>
-            </section>
-
-
-            <section class="content-section">
-
-                <div class="section-heading">
-                    <div>
-                        <p class="section-subtitle">EXPLORE THE BEST</p>
-                        <h2>Popular Games</h2>
-                    </div>
-
-                    <a href="./games.html" class="view-all-link">
-                        View all games →
-                    </a>
                 </div>
 
-                <div class="games-grid" id="popular-games">
+                <a href="./deals.html" class="secondary-button">
+                    Explore Deals
+                </a>
+            </div>
 
-                    <article class="game-card">
-                        <div class="game-image placeholder-image"></div>
-                        <div class="game-info">
-                            <h3>Game Title</h3>
-                            <p>Action · Adventure</p>
-                        </div>
-                    </article>
-
-                    <article class="game-card">
-                        <div class="game-image placeholder-image"></div>
-                        <div class="game-info">
-                            <h3>Game Title</h3>
-                            <p>RPG · Open World</p>
-                        </div>
-                    </article>
-
-                    <article class="game-card">
-                        <div class="game-image placeholder-image"></div>
-                        <div class="game-info">
-                            <h3>Game Title</h3>
-                            <p>Action · RPG</p>
-                        </div>
-                    </article>
-
-                    <article class="game-card">
-                        <div class="game-image placeholder-image"></div>
-                        <div class="game-info">
-                            <h3>Game Title</h3>
-                            <p>Adventure · Fantasy</p>
-                        </div>
-                    </article>
-
-                </div>
-
-            </section>
-
-
-            <section class="deals-section">
-
-                <div class="deals-content">
-                    <div>
-                        <p class="section-subtitle">SAVE MONEY, PLAY MORE</p>
-                        <h2>Find the best gaming deals.</h2>
-                        <p>
-                            Discover great discounts and get your favorite
-                            games at the best prices.
-                        </p>
-                    </div>
-
-                    <a href="./deals.html" class="secondary-button">
-                        Explore Deals
-                    </a>
-                </div>
-
-            </section>
-
-        </main>
+        </section>
 
     </main>
+    <template id="game-card-template">
+        <a class="game-card-link" data-link>
+            <article class="game-card">
+
+                <img class="game-image" data-image alt="">
+
+                <div class="game-info">
+
+                    <h3 data-title></h3>
+
+                    <div class="game-details">
+                        <p data-rating></p>
+                        <p data-release></p>
+                    </div>
+
+                </div>
+
+            </article>
+        </a>
+    </template>
+
 
     <div id="footer"></div>
 </body>
