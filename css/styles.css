@@ -393,6 +393,413 @@ a {
     object-fit: cover;
 }
 
+.games-page {
+    min-height: 70vh;
+}
+
+.games-description {
+    color: #a1a1aa;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.platform-filters {
+    background-color: #191e2a;
+    border: 1px solid #292f3d;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+.filter-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-heading h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.clear-filters {
+    background: none;
+    border: none;
+    color: #a78bfa;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clear-filters:hover {
+    color: #c4b5fd;
+}
+
+.platform-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.platform-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: #252b3a;
+    border: 1px solid #353c4d;
+    border-radius: 6px;
+
+    padding: 10px 14px;
+
+    color: #d4d4d8;
+    font-size: 0.9rem;
+
+    cursor: pointer;
+    transition: border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.platform-option:hover {
+    border-color: #8b5cf6;
+}
+
+.platform-option input {
+    accent-color: #8b5cf6;
+    cursor: pointer;
+}
+
+.platform-option:has(input:checked) {
+    background-color: #30204d;
+    border-color: #8b5cf6;
+    color: #ffffff;
+}
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.results-heading h3 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.results-heading p {
+    color: #a1a1aa;
+    font-size: 0.9rem;
+}
+
+.load-more-button {
+    display: block;
+    margin: 40px auto 10px;
+    padding: 14px 30px;
+
+    background-color: #8b5cf6;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 0.95rem;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.load-more-button:hover {
+    background-color: #7c3aed;
+}
+
+.load-more-button:disabled {
+    background-color: #51436f;
+    cursor: wait;
+}
+
+.load-more-button[hidden] {
+    display: none;
+}
+
+.deals-page .games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.deals-page .deal-card {
+    overflow: hidden;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.deals-page .deal-card .game-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.deals-page .deal-card .game-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.deals-page .deal-card h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.deals-page .deal-store {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: #b8b8c7;
+}
+
+.deals-page .deal-store img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.deals-page .deal-prices {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.deals-page .deal-prices p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.deals-page .deal-prices [data-normal-price] {
+    color: #999;
+    text-decoration: line-through;
+}
+
+.deals-page .deal-prices [data-sale-price] {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.deals-page .deal-prices [data-savings] {
+    background-color: #6c45c5;
+    color: white;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.deals-page .deal-card [data-deal-link] {
+    display: inline-block;
+    width: fit-content;
+    padding: 8px 14px;
+    background-color: #6c45c5;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.deals-page .deal-card [data-deal-link]:hover {
+    background-color: #805ce0;
+}
+
+.game-search {
+    margin-bottom: 30px;
+}
+
+.game-search form {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+}
+
+.game-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid #343445;
+    border-radius: 8px;
+    background-color: #1a1a27;
+    color: white;
+    font-size: 1rem;
+}
+
+.game-search input:focus {
+    outline: 2px solid #805ce0;
+    border-color: transparent;
+}
+
+.game-search button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6c45c5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-search button:hover {
+    background-color: #805ce0;
+}
+
+.game-search button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.game-card {
+    position: relative;
+}
+
+.favorite-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(15, 15, 25, 0.85);
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.favorite-button:hover {
+    transform: scale(1.1);
+    color: #b58aff;
+}
+
+.favorite-button:focus-visible {
+    outline: 2px solid #b58aff;
+    outline-offset: 2px;
+}
+
+
+.site-footer {
+    margin-top: 60px;
+    padding: 35px 20px;
+    background-color: #151520;
+    border-top: 1px solid #292938;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: #a78bfa;
+}
+
+.footer-container>p {
+    color: #aaaaba;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.footer-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.footer-navigation a {
+    color: #d0d0dc;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-navigation a:hover {
+    color: #a78bfa;
+}
+
+.footer-copyright {
+    padding-top: 15px;
+    border-top: 1px solid #292938;
+    width: 100%;
+}
+
+@media (max-width: 500px) {
+    .game-search form {
+        flex-wrap: wrap;
+    }
+
+    .game-search input {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .deals-page .games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .deals-page .deal-card .game-image {
+        height: 120px;
+    }
+
+    .deals-page .deal-card .game-info {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .platform-filters {
+        padding: 18px;
+    }
+
+    .platform-options {
+        gap: 8px;
+    }
+
+    .platform-option {
+        padding: 9px 10px;
+        font-size: 0.8rem;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+}
+
 @media screen and (max-width: 650px) {
 
     .game-details-page {
@@ -417,6 +824,8 @@ a {
     }
 
 }
+
+
 
 @media screen and (max-width: 650px) {
 
@@ -487,4 +896,27 @@ a {
         align-items: flex-start;
     }
 
+}
+
+@keyframes card-appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.game-card {
+    animation: card-appear 0.4s ease-out both;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .game-card {
+        animation: none;
+    }
 }

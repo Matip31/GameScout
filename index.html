@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="GameScout - Discover games and find the best gaming deals.">
+    <meta name="author" content="Matias Ponce">
 
     <title>GameScout | Discover Your Next Game</title>
 
@@ -80,25 +81,26 @@
 
     </main>
     <template id="game-card-template">
-        <a class="game-card-link" data-link>
-            <article class="game-card">
-
+        <article class="game-card">
+            <a class="game-card-link" data-link>
                 <img class="game-image" data-image alt="">
 
                 <div class="game-info">
-
                     <h3 data-title></h3>
 
                     <div class="game-details">
                         <p data-rating></p>
                         <p data-release></p>
                     </div>
-
                 </div>
+            </a>
 
-            </article>
-        </a>
+            <button class="favorite-button" data-favorite type="button">
+                ♡
+            </button>
+        </article>
     </template>
+
 
 
     <div id="footer"></div>

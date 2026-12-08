@@ -31,9 +31,6 @@ export default class GameDetails {
         document.querySelector("#game-release").textContent =
             game.released || "Release date unavailable";
 
-        // RAWG provides a description with HTML tags.
-        // We extract the text before displaying it.
-
         const descriptionElement = document.createElement("div");
 
         descriptionElement.innerHTML = game.description || "";

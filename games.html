@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore games and filter by your favorite gaming platforms.">
+    <meta name="author" content="Matias Ponce">
+
+    <title>GameScout | Explore Games</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <main class="games-page">
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">FIND YOUR NEXT ADVENTURE</p>
+                    <h1>Explore Games</h1>
+                    <p class="games-description">
+                        Browse our collection and discover games
+                        available on your favorite platforms.
+                    </p>
+                </div>
+            </div>
+            <div class="game-search">
+                <form id="game-search-form">
+                    <input type="search" id="game-search-input" placeholder="Search for a game..."
+                        aria-label="Search games">
+
+                    <button type="submit">
+                        Search
+                    </button>
+
+                    <button type="button" id="clear-search">
+                        Clear
+                    </button>
+                </form>
+            </div>
+
+            <section class="platform-filters">
+
+                <div class="filter-heading">
+                    <h2>Filter by Platform</h2>
+
+                    <button id="clear-filters" class="clear-filters">
+                        Clear filters
+                    </button>
+                </div>
+
+                <div id="platform-filters" class="platform-options">
+                    <p>Loading platforms...</p>
+                </div>
+
+            </section>
+            <section class="platform-filters">
+
+                <div class="filter-heading">
+                    <h2>Filter by Genre</h2>
+                </div>
+
+                <div id="genre-filters" class="platform-options">
+                    <p>Loading genres...</p>
+                </div>
+
+            </section>
+
+            <div class="results-heading">
+                <h2>Games</h2>
+                <p id="results-count">Loading games...</p>
+            </div>
+
+            <div class="games-grid" id="games-list"></div>
+            <button id="load-more-games" class="load-more-button">
+                Load More Games
+            </button>
+        </section>
+
+    </main>
+
+    <template id="game-card-template">
+        <article class="game-card">
+            <a class="game-card-link" data-link>
+                <img class="game-image" data-image alt="">
+
+                <div class="game-info">
+                    <h3 data-title></h3>
+
+                    <div class="game-details">
+                        <p data-rating></p>
+                        <p data-release></p>
+                    </div>
+                </div>
+            </a>
+
+            <button class="favorite-button" data-favorite type="button">
+                ♡
+            </button>
+        </article>
+    </template>
+
+
+    <div id="footer"></div>
+
+</body>
+
+</html>

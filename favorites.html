@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage your favorite games on GameScout.">
+    <meta name="author" content="Matias Ponce">
+    <title>GameScout | My Favorites</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <main class="games-page">
+        <section class="content-section">
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">YOUR PERSONAL COLLECTION</p>
+                    <h1>My Favorites</h1>
+                    <p class="games-description">
+                        Keep track of the games you love.
+                    </p>
+                </div>
+            </div>
+
+            <div class="results-heading">
+                <h2>Saved Games</h2>
+                <p id="favorites-count"></p>
+            </div>
+
+            <div class="games-grid" id="favorites-list"></div>
+        </section>
+    </main>
+
+    <template id="game-card-template">
+        <article class="game-card">
+            <a class="game-card-link" data-link>
+                <img class="game-image" data-image alt="">
+
+                <div class="game-info">
+                    <h3 data-title></h3>
+
+                    <div class="game-details">
+                        <p data-rating></p>
+                        <p data-release></p>
+                    </div>
+                </div>
+            </a>
+
+            <button class="favorite-button" data-favorite type="button">
+                ♡
+            </button>
+        </article>
+    </template>
+
+    <div id="footer"></div>
+</body>
+
+</html>

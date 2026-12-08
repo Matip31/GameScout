@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the best PC game deals across digital stores.">
+    <meta name="author" content="Matias Ponce">
+    <title>GameScout | Game Deals</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <main class="deals-page">
+        <section class="content-section">
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">SAVE ON YOUR NEXT GAME</p>
+                    <h1>Game Deals</h1>
+                    <p class="games-description">
+                        Discover great deals on PC games across different stores.
+                    </p>
+                </div>
+            </div>
+
+            <div class="results-heading">
+                <h2>Available Deals</h2>
+                <p id="deals-count">Loading deals...</p>
+            </div>
+
+            <div class="games-grid" id="deals-list"></div>
+        </section>
+    </main>
+
+    <template id="deal-card-template">
+        <article class="game-card deal-card">
+            <img class="game-image" data-image alt="">
+
+            <div class="game-info">
+                <h3 data-title></h3>
+
+                <div class="deal-store">
+                    <img data-store-logo alt="">
+                    <span data-store></span>
+                </div>
+
+                <div class="deal-prices">
+                    <p data-normal-price></p>
+                    <p data-sale-price></p>
+                    <span data-savings></span>
+                </div>
+
+                <a data-deal-link target="_blank" rel="noopener noreferrer">
+                    View Deal
+                </a>
+            </div>
+        </article>
+    </template>
+
+    <div id="footer"></div>
+</body>
+
+</html>
