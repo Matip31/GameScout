@@ -27,6 +27,31 @@ async function loadHeader() {
 }
 
 
+async function loadFooter() {
+    const footerContainer = document.querySelector("#footer");
+
+    if (!footerContainer) return;
+
+    try {
+        const response = await fetch(
+            new URL("../partials/footer.html", import.meta.url)
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load footer");
+        }
+
+        const footerHTML = await response.text();
+
+        footerContainer.innerHTML = footerHTML;
+
+    } catch (error) {
+        console.error("Error loading footer:", error);
+    }
+}
+
+
+
 function setupNavigation() {
     const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
@@ -58,6 +83,7 @@ function setupNavigation() {
 }
 
 loadHeader();
+loadFooter();
 
 async function loadInitialGames() {
     try {
